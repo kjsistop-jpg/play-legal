@@ -12,6 +12,7 @@
 - [콘크리트기사 실기 필답형](https://kjsistop-jpg.github.io/play-legal/concrete-engineer-written.html)
 - [벽돌깨기](https://kjsistop-jpg.github.io/play-legal/brick-breaker.html)
 - [출장신고서](https://kjsistop-jpg.github.io/play-legal/business-trip-report.html)
+- [AI 바둑 개인정보처리방침](https://kjsistop-jpg.github.io/play-legal/ai-baduk.html)
 - [AI Cube Race 개인정보처리방침](https://kjsistop-jpg.github.io/play-legal/ai-cube-race.html)
 
 운영 및 배포: GitHub Pages, `main` 브랜치의 `/(root)` 경로
