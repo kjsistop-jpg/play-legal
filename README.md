@@ -14,6 +14,7 @@
 - [출장신고서](https://kjsistop-jpg.github.io/play-legal/business-trip-report.html)
 - [AI 바둑 개인정보처리방침](https://kjsistop-jpg.github.io/play-legal/ai-baduk.html)
 - [AI Cube Race 개인정보처리방침](https://kjsistop-jpg.github.io/play-legal/ai-cube-race.html)
+- [AI 당구 프로 개인정보처리방침](https://kjsistop-jpg.github.io/play-legal/ai-billiards-pro.html)
 
 운영 및 배포: GitHub Pages, `main` 브랜치의 `/(root)` 경로
 
